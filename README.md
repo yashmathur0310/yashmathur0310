@@ -3,15 +3,12 @@
 </p>
 
 <p align="center">
-  <a href="https://yashmathur0310-website.vercel.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&pause=1200&color=A855F7&center=true&vCenter=true&width=600&lines=Building+AI+Products+That+Make+Teams+Faster.;Where+Data%2C+Applied+AI+and+Learning+Meet.;Shaping+the+Forward+Deployed+Engineer+Track." alt="Typing intro"/>
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&pause=1200&color=A855F7&center=true&vCenter=true&width=600&lines=Building+AI+Products+That+Make+Teams+Faster.;Where+Data%2C+Applied+AI+and+Learning+Meet.;Shaping+the+Forward+Deployed+Engineer+Track." alt="Typing intro"/>
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/yash-mathur-0310/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:yashmathur031045@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat&logo=gmail&logoColor=white" alt="Gmail"/></a>
-  <a href="https://yashmathur0310-website.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white" alt="Portfolio"/></a>
   <img src="https://komarev.com/ghpvc/?username=yashmathur0310&label=Profile%20views&color=8a2be2&style=flat" alt="Profile views"/>
 </p>
 
@@ -21,19 +18,20 @@ I'm an **Associate Product Manager** who builds products where **data, applied A
 
 These days I'm shaping a **Forward Deployed Engineer** curriculum centred on agentic AI and customer-facing skills, and automating workflows with AI agents along the way.
 
-<img align="right" width="380" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Working on AI and data dashboards"/>
+<img align="right" width="320" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Working on AI and data dashboards"/>
 
 ```bash
 > whoami
 
-Name        : Yash Mathur
-Role        : Associate Product Manager @ Interview Kickstart
-Location    : Gwalior, India
+Name     : Yash Mathur
+Role     : Associate Product Manager
+Company  : Interview Kickstart
+Location : Gwalior, India
 
 Focus Areas :
   • Agentic AI & Automation
   • AI Product Management
-  • LLM Apps & Retrieval-Augmented Generation
+  • LLM Apps & RAG
   • Data Analytics & BI
   • Customer-Facing Solutions
 ```
@@ -76,3 +74,5 @@ Focus Areas :
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8EA2EE,100:CC9ED1&height=120&section=footer" alt="footer"/>
 </p>
+
+<!-- last-refreshed: not yet -->
