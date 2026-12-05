@@ -73,8 +73,6 @@ Focus Areas :
 
 ---
 
-<p align="center"><i>always up for a chat about agentic AI, edtech or data. feel free to reach out!</i></p>
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8EA2EE,100:CC9ED1&height=120&section=footer" alt="footer"/>
 </p>
